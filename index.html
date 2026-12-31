@@ -69,7 +69,7 @@ a{color:inherit;text-decoration:none}
 .promo{background:var(--blush);padding:9px 18px;text-align:center;font-size:11.5px;line-height:1.7;color:var(--ink)}
 .promo b{font-weight:500;color:var(--accent);letter-spacing:.02em;margin-right:6px}
 .promo span{white-space:nowrap}
-.promo span + span::before{content:"·";margin:0 5px;color:var(--muted)}
+.promo span:not(:last-child)::after{content:"·";margin:0 5px;color:var(--muted)}
 .promo .lat{font-family:var(--en);font-size:12.5px;letter-spacing:.02em}
 
 /* ---------- hero ---------- */
@@ -219,11 +219,10 @@ footer .lat{font-family:var(--en);font-weight:500;font-size:13px}
 <div class="wrap">
 
   <div class="promo">
-    <b>12월 이벤트</b>
-    <span>12.31까지 지금 가격</span>
+    <b>1월 이벤트</b>
     <span>2인 동시펌 5,000원 할인</span>
     <span>알림받기 쿠폰</span>
-    <span><span class="lat">1.1</span> 유유래쉬 오픈</span>
+    <span>유유래쉬 오픈</span>
   </div>
 
   <div class="top">
@@ -245,7 +244,7 @@ footer .lat{font-family:var(--en);font-weight:500;font-size:13px}
       <a class="btn btn-wine" href="https://m.place.naver.com/place/1222340013/ticket">네이버 예약</a>
       <a class="btn btn-blush" href="https://pf.kakao.com/_xopxjun">카카오톡 문의</a>
     </div>
-    <p class="note-new"><span class="lat">2027. 1. 1.</span> 유유래쉬 오픈</p>
+    <p class="note-new"><span class="lat">New</span> 유유래쉬</p>
 
   </header>
 
@@ -271,11 +270,10 @@ footer .lat{font-family:var(--en);font-weight:500;font-size:13px}
 
     <div class="panel" id="p-perm">
       <div class="slip" style="padding-top:8px;padding-bottom:8px">
-        <div class="item"><span class="nm">프리미엄 마스카라펌</span><span class="pr">45,000원</span></div>
-        <div class="item"><span class="nm">시그니처 클리닉펌<span class="rec">pick!</span></span><span class="pr">35,000원</span></div>
+        <div class="item"><span class="nm">프리미엄 마스카라펌</span><span class="pr">50,000원</span></div>
+        <div class="item"><span class="nm">시그니처 클리닉펌<span class="rec">pick!</span></span><span class="pr">40,000원</span></div>
         <div class="item"><span class="nm">2인 동시펌</span><span class="pr">각 5,000원 할인</span></div>
       </div>
-      <p class="notice">펌 가격 인상 안내 · <span class="lat">12.31</span>까지는 지금 가격<br><span class="lat">1.1</span>부터 클리닉펌 40,000 · 마스카라펌 50,000</p>
     </div>
 
     <div class="chips">
@@ -391,7 +389,7 @@ footer .lat{font-family:var(--en);font-weight:500;font-size:13px}
       </details>
       <details>
         <summary>유유래쉬는 어떤 시술인가요?<span class="plus">+</span></summary>
-        <div class="a">핀셋으로 한 올씩 모아주지 않아도, 영양제 브러쉬로 가볍게 빗어주면 결이 가지런하게 정리되는 디자인 연장이에요. 마스카라보다 여리여리하고, 메이크업샵에서 붙인 듯한 느낌을 좋아하시는 분께 추천드려요. <span class="lat">2027. 1. 1.</span>부터 시술을 시작해요. 아이 메이크업은 지우고 오시는 걸 권해요.</div>
+        <div class="a">핀셋으로 한 올씩 모아주지 않아도, 영양제 브러쉬로 가볍게 빗어주면 결이 가지런하게 정리되는 디자인 연장이에요. 마스카라보다 여리여리하고, 메이크업샵에서 붙인 듯한 느낌을 좋아하시는 분께 추천드려요. 지금 시술하고 있어요. 아이 메이크업은 지우고 오시는 걸 권해요.</div>
       </details>
       <details>
         <summary>처음 방문인데 준비할 게 있나요?<span class="plus">+</span></summary>
